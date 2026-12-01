@@ -129,8 +129,8 @@
     <section class="contact" id="contact">
       <div class="wrap">
         <p class="label">Contact</p>
-        <h2 class="rv">Let's build <em>something</em> together.</h2>
-        <p class="muted rv">${esc(P.status)}</p>
+        <h2 class="rv">Say <em>hi</em>.</h2>
+        <p class="muted rv">Based in ${esc(P.location)}. Happy to chat about products, tech, or anything I've shipped.</p>
         <div class="mail rv">
           <a href="mailto:${esc(P.email)}">${esc(P.email)}</a>
           <button type="button" class="btn" id="copy">Copy</button>

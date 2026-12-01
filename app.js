@@ -114,22 +114,14 @@
   function renderContact() {
     const p = S.person;
     return `<div class="p-kicker"><span>Incoming transmission</span><span>Comet</span></div>
-      <h2 class="p-title" id="panel-title">Let's build something.</h2>
-      <p class="p-tagline">I'm looking for a full-time role in a product or mobile engineering team. Based in Pune; open to remote and relocation.</p>
+      <h2 class="p-title" id="panel-title">Say hi.</h2>
+      <p class="p-tagline">Based in ${esc(p.location)}. Happy to chat about products, tech, or anything I've shipped.</p>
       <a class="big-mail" href="mailto:${esc(p.email)}">${esc(p.email)}</a>
       <div class="row-btns">
         <button class="btn small primary" data-action="copy">Copy email</button>
         <a class="btn small" href="${esc(p.links.linkedin)}" target="_blank" rel="noopener">LinkedIn ↗</a>
         <a class="btn small" href="${esc(p.links.github)}" target="_blank" rel="noopener">GitHub ↗</a>
-      </div>
-      <h3 class="p-h">Roles I fit</h3>
-      ${chips(['Product Engineer', 'Full-Stack Engineer', 'iOS Developer (SwiftUI)', 'Mobile Engineer', 'Backend Developer'])}
-      <h3 class="p-h">What you get</h3>
-      <ul class="p-list">
-        <li>Someone who has taken products from a sketch to the App Store, Play Store and production servers, alone, many times.</li>
-        <li>Product judgement earned the hard way: validating cheaply, cutting scope, and stopping cleanly when the numbers say so.</li>
-        <li>Design included: I've done the UI/UX and branding for everything here.</li>
-      </ul>`;
+      </div>`;
   }
 
   function renderPlain() {
@@ -187,7 +179,7 @@
         .join('')}</div>
 
       <h2>Contact</h2>
-      <p class="intro-text">Email <a href="mailto:${esc(p.email)}">${esc(p.email)}</a>. Based in ${esc(p.location)}; open to remote and relocation. Languages: ${esc(p.languages)}.</p>`;
+      <p class="intro-text">Email <a href="mailto:${esc(p.email)}">${esc(p.email)}</a>. Based in ${esc(p.location)}. Languages: ${esc(p.languages)}.</p>`;
   }
 
   /* ================================================================
@@ -300,11 +292,11 @@
   function hyperdrive() {
     if (!webgl || state.mode !== 'explore') return;
     state.hyper = 6;
-    toast('Achievement unlocked: <b>Hyperdrive</b>. Now imagine this energy on your team.', 5000);
+    toast('Achievement unlocked: <b>Hyperdrive</b>.', 5000);
   }
 
   console.log(
-    '%c multi.bit %c Hey, fellow dev 👋\nYou opened the console, so you are my kind of person.\nTry the Konami code on the page, or just type "hire".\n→ ' + S.person.email,
+    '%c multi.bit %c Hey, fellow dev 👋\nYou opened the console, so you are my kind of person.\nTry the Konami code on the page, or just type "hello".\n→ ' + S.person.email,
     'background:linear-gradient(90deg,#ffb347,#ff5e7a,#8b5bff);color:#12041a;font-weight:700;padding:4px 8px;border-radius:4px',
     'color:#9aa0c3'
   );
@@ -321,7 +313,7 @@
 
     if (k.length === 1) {
       typed = (typed + k).slice(-8);
-      if (typed.endsWith('hire') && state.mode === 'explore') {
+      if (typed.endsWith('hello') && state.mode === 'explore') {
         focusOn('contact');
         toast('Secret shortcut found. Here is how to reach me.');
       }
@@ -360,7 +352,7 @@
     '> calibrating SwiftUI thrusters ......... ok',
     '> warming PHP reactors .................. ok',
     '> flushing outbox ....... 52,000+ actions delivered',
-    '> status: OPEN TO FULL-TIME ROLES',
+    '> based in: PUNE, INDIA',
   ];
   const bootEl = $('#boot');
   let bootDone = false;

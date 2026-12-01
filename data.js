@@ -5,12 +5,12 @@ window.SITE = {
     title: 'Product Engineer',
     disciplines: ['iOS', 'Android', 'Web', 'Backend', 'Design'],
     location: 'Pune, India',
-    status: 'Open to full-time roles · Pune, Bengaluru, remote or relocation',
+    status: 'Based in Pune · Building products',
     since: 2016,
     intro:
       "I'm a self-taught product engineer. Since 2016 I've been designing, building and shipping my own products: native iOS and Android apps, web platforms, backends, and the UI/UX for all of them.",
     pitch:
-      'I take a product from the first sketch and database schema through App Store and Play Store releases to production servers. Now I want to bring that ownership to a product or mobile engineering team.',
+      'I take a product from the first sketch and database schema through App Store and Play Store releases to production servers.',
     email: 'the.multibit@gmail.com',
     links: {
       linkedin: 'https://www.linkedin.com/in/multibit/',
