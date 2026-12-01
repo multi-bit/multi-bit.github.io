@@ -397,7 +397,7 @@
 
   function startRotator() {
     const el = $('#rotator');
-    const words = ['iOS', 'Android', 'Web', 'Backend', 'Design', 'all of it'];
+    const words = ['iOS', 'Android', 'Web', 'Backend', 'Design', '3D', 'Algo trading', 'AI', 'all of it'];
     const glyphs = '!<>-_\\/[]{}—=+*^?#01';
     let i = 0;
     const scramble = (word) => {
