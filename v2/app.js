@@ -62,6 +62,7 @@
 
   const byId = Object.fromEntries(S.bodies.map((b) => [b.id, b]));
   const products = WORK_ORDER.map((id) => byId[id]).filter(Boolean);
+  const models = S.bodies.filter((b) => b.kind === 'model');
 
   document.getElementById('app').innerHTML = `
     <section class="hero wrap" id="top">
@@ -87,6 +88,17 @@
         ${products.map((b, i) => `<a href="#${b.id}"><span>${pad(i + 1)}</span>${esc(b.name)}<em>${esc(b.years)}</em></a>`).join('')}
       </nav>
       ${products.map(work).join('')}
+    </section>
+
+    <section class="wrap" id="three-d">
+      <div class="sec-head rv">
+        <p class="label">3D work</p>
+        <h2>From a floor plan to an <em>interactive</em> model.</h2>
+      </div>
+      <nav class="index rv" aria-label="3D work">
+        ${models.map((b, i) => `<a href="#${b.id}"><span>${pad(i + 1)}</span>${esc(b.name)}<em>${esc(b.years)}</em></a>`).join('')}
+      </nav>
+      ${models.map((b, i) => work(b, i)).join('')}
     </section>
 
     <section class="wrap" id="beside">

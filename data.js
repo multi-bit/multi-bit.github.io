@@ -3,7 +3,7 @@ window.SITE = {
     name: 'Akshay Sankpal',
     handle: 'multi.bit',
     title: 'Product Engineer',
-    disciplines: ['iOS', 'Android', 'Web', 'Backend', 'Design'],
+    disciplines: ['iOS', 'Android', 'Web', 'Backend', 'Design', '3D'],
     location: 'Pune, India',
     status: 'Based in Pune · Building products',
     since: 2016,
@@ -54,6 +54,7 @@ window.SITE = {
     { group: 'Infra', items: ['AWS (EC2, S3)', 'DigitalOcean', 'Cloudflare R2', 'nginx', 'Linux'] },
     { group: 'Integrations', items: ['WhatsApp Business API', 'Meta Graph API & Pixel', 'Razorpay', 'Telegram bots'] },
     { group: 'Web & design', items: ['JavaScript', 'HTML', 'CSS', 'UI/UX', 'Branding', 'App-store visuals'] },
+    { group: '3D', items: ['Blender', 'glTF / GLB', 'model-viewer'] },
   ],
 
   // Ordered by orbit, from the core outwards (oldest to newest).
@@ -237,6 +238,32 @@ window.SITE = {
       look: { size: 1.0, orbit: 42, speed: 0.017, tilt: -0.1, wire: true, glow: '#7dffb0' },
     },
     {
+      id: 'parijat',
+      kind: 'model',
+      name: 'Parijat House',
+      short: 'Parijat',
+      years: 'Dec 2026',
+      tagline: 'From a floor plan to an interactive exterior 3D model of a G+1 home with a terrace.',
+      role: '3D work · Blender + Claude',
+      status: 'Live interactive viewer',
+      stats: [
+        { value: 1, label: 'G+1 exterior model' },
+        { value: 7, label: 'camera views' },
+        { value: 2, label: 'day / night modes' },
+      ],
+      highlights: [
+        'Started from the floor plan and modelled the exterior in Blender: plaster facade, feature tower, gallery, terrace pergola, planters and tanks.',
+        'Exported a simplified flat-colour GLB and built a web viewer with model-viewer: orbit, zoom, pan, preset views, day/night and lights.',
+        'Used Claude alongside Blender for the modelling workflow and the interactive viewer.',
+      ],
+      stack: ['Blender', 'glTF / GLB', 'model-viewer', 'Claude'],
+      links: [
+        ['Open the 3D viewer', 'https://multi-bit.github.io/parijat-house/'],
+        ['GitHub', 'https://github.com/multi-bit/parijat-house'],
+      ],
+      look: { size: 1.15, orbit: 45, speed: 0.015, tilt: 0.08, colors: ['#2a241c', '#c4b8a0', '#e08a4c'], scale: 2.0, bands: 0.25, glow: '#e08a4c' },
+    },
+    {
       id: 'lab',
       kind: 'station',
       name: 'The Lab',
@@ -255,7 +282,7 @@ window.SITE = {
       ],
       stack: ['Python', 'Flask', 'pandas', 'pytest', 'MQL5', 'Pine Script'],
       links: [],
-      look: { orbit: 48, speed: 0.012, tilt: 0.22 },
+      look: { orbit: 51, speed: 0.012, tilt: 0.22 },
     },
   ],
 };

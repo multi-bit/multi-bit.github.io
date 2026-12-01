@@ -71,7 +71,7 @@
       : '';
 
   const kindLabel = (b) =>
-    ({ belt: 'Asteroid belt', station: 'Space station', core: 'The core', contact: 'Comet' }[b.kind] ||
+    ({ belt: 'Asteroid belt', station: 'Space station', model: '3D work', core: 'The core', contact: 'Comet' }[b.kind] ||
       (b.look && b.look.wire ? 'Protoplanet' : 'Planet'));
 
   function renderBody(b) {
@@ -127,6 +127,7 @@
   function renderPlain() {
     const p = S.person;
     const planets = S.bodies.filter((b) => b.kind === 'planet');
+    const models = S.bodies.filter((b) => b.kind === 'model');
     const origins = byId.origins;
     const lab = byId.lab;
     const card = (b) => `<article class="prod-card" style="--c:${colorOf(b)}">
@@ -159,6 +160,9 @@
 
       <h2>Products</h2>
       ${planets.map(card).join('')}
+
+      <h2>3D work</h2>
+      ${models.map(card).join('')}
 
       <h2>Experience</h2>
       <div class="exp">${S.experience
@@ -771,7 +775,7 @@
   })();
 
   /* Planets */
-  const PHASES = { feast: 1.1, soozy: 2.3, twl: 0.2, fit9: 4.2, pokkee: 5.3, cheerfor: 3.4, lab: 2.9 };
+  const PHASES = { feast: 1.1, soozy: 2.3, twl: 0.2, fit9: 4.2, pokkee: 5.3, cheerfor: 3.4, parijat: 1.7, lab: 2.9 };
 
   function makePlanet(b) {
     const L = b.look;
@@ -1229,7 +1233,7 @@
   }
 
   S.bodies.forEach((b) => {
-    if (b.kind === 'planet') makePlanet(b);
+    if (b.kind === 'planet' || b.kind === 'model') makePlanet(b);
     else if (b.kind === 'belt') makeBelt(b);
     else if (b.kind === 'station') makeStation(b);
   });
